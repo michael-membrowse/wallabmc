@@ -1,0 +1,112 @@
+[
+  {
+    "target_name": "nucleo_f767zi",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y --no-install-recommends ninja-build device-tree-compiler gperf && pip install west && west init -l . && west update --narrow -o=--depth=1 && pip install -r ../zephyr/scripts/requirements-base.txt -r ../bootloader/mcuboot/zephyr/requirements.txt -r ../modules/hal/espressif/zephyr/requirements.txt && west sdk install -b $HOME -t arm-zephyr-eabi --personal-access-token \"$GITHUB_TOKEN\"",
+    "build_cmd": "west update --narrow -o=--depth=1 && west build --sysbuild -p always -b nucleo_f767zi -d build-nucleo_f767zi .",
+    "elf": "build-nucleo_f767zi/wallabmc/zephyr/zephyr.elf",
+    "ld": "build-nucleo_f767zi/wallabmc/zephyr/linker.cmd",
+    "map_file": "build-nucleo_f767zi/wallabmc/zephyr/zephyr.map",
+    "linker_vars": "",
+    "skip_sections": ""
+  },
+  {
+    "target_name": "nucleo_f767zi_atlantis",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y --no-install-recommends ninja-build device-tree-compiler gperf && pip install west && west init -l . && west update --narrow -o=--depth=1 && pip install -r ../zephyr/scripts/requirements-base.txt -r ../bootloader/mcuboot/zephyr/requirements.txt -r ../modules/hal/espressif/zephyr/requirements.txt && west sdk install -b $HOME -t arm-zephyr-eabi --personal-access-token \"$GITHUB_TOKEN\"",
+    "build_cmd": "west update --narrow -o=--depth=1 && west build --sysbuild -p always -b nucleo_f767zi/stm32f767xx/atlantis -d build-nucleo_f767zi_atlantis .",
+    "elf": "build-nucleo_f767zi_atlantis/wallabmc/zephyr/zephyr.elf",
+    "ld": "build-nucleo_f767zi_atlantis/wallabmc/zephyr/linker.cmd",
+    "map_file": "build-nucleo_f767zi_atlantis/wallabmc/zephyr/zephyr.map",
+    "linker_vars": "",
+    "skip_sections": ""
+  },
+  {
+    "target_name": "nucleo_f756zg",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y --no-install-recommends ninja-build device-tree-compiler gperf && pip install west && west init -l . && west update --narrow -o=--depth=1 && pip install -r ../zephyr/scripts/requirements-base.txt -r ../bootloader/mcuboot/zephyr/requirements.txt -r ../modules/hal/espressif/zephyr/requirements.txt && west sdk install -b $HOME -t arm-zephyr-eabi --personal-access-token \"$GITHUB_TOKEN\"",
+    "build_cmd": "west update --narrow -o=--depth=1 && west build --sysbuild -p always -b nucleo_f756zg -d build-nucleo_f756zg .",
+    "elf": "build-nucleo_f756zg/wallabmc/zephyr/zephyr.elf",
+    "ld": "build-nucleo_f756zg/wallabmc/zephyr/linker.cmd",
+    "map_file": "build-nucleo_f756zg/wallabmc/zephyr/zephyr.map",
+    "linker_vars": "",
+    "skip_sections": ""
+  },
+  {
+    "target_name": "hifive_premier_p550_mcu",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y --no-install-recommends ninja-build device-tree-compiler gperf && pip install west && west init -l . && west update --narrow -o=--depth=1 && pip install -r ../zephyr/scripts/requirements-base.txt -r ../bootloader/mcuboot/zephyr/requirements.txt -r ../modules/hal/espressif/zephyr/requirements.txt && west sdk install -b $HOME -t arm-zephyr-eabi --personal-access-token \"$GITHUB_TOKEN\"",
+    "build_cmd": "west update --narrow -o=--depth=1 && west build --sysbuild -p always -b hifive_premier_p550_mcu -d build-hifive_premier_p550_mcu .",
+    "elf": "build-hifive_premier_p550_mcu/wallabmc/zephyr/zephyr.elf",
+    "ld": "build-hifive_premier_p550_mcu/wallabmc/zephyr/linker.cmd",
+    "map_file": "build-hifive_premier_p550_mcu/wallabmc/zephyr/zephyr.map",
+    "linker_vars": "",
+    "skip_sections": ""
+  },
+  {
+    "target_name": "atlantis_slt_mcu",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y --no-install-recommends ninja-build device-tree-compiler gperf && pip install west && west init -l . && west update --narrow -o=--depth=1 && pip install -r ../zephyr/scripts/requirements-base.txt -r ../bootloader/mcuboot/zephyr/requirements.txt -r ../modules/hal/espressif/zephyr/requirements.txt && west sdk install -b $HOME -t arm-zephyr-eabi --personal-access-token \"$GITHUB_TOKEN\"",
+    "build_cmd": "west update --narrow -o=--depth=1 && west build --sysbuild -p always -b atlantis_slt_mcu -d build-atlantis_slt_mcu .",
+    "elf": "build-atlantis_slt_mcu/wallabmc/zephyr/zephyr.elf",
+    "ld": "build-atlantis_slt_mcu/wallabmc/zephyr/linker.cmd",
+    "map_file": "build-atlantis_slt_mcu/wallabmc/zephyr/zephyr.map",
+    "linker_vars": "",
+    "skip_sections": ""
+  },
+  {
+    "target_name": "atlantis_evb_mcu",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y --no-install-recommends ninja-build device-tree-compiler gperf && pip install west && west init -l . && west update --narrow -o=--depth=1 && pip install -r ../zephyr/scripts/requirements-base.txt -r ../bootloader/mcuboot/zephyr/requirements.txt -r ../modules/hal/espressif/zephyr/requirements.txt && west sdk install -b $HOME -t arm-zephyr-eabi --personal-access-token \"$GITHUB_TOKEN\"",
+    "build_cmd": "west update --narrow -o=--depth=1 && west build --sysbuild -p always -b atlantis_evb_mcu -d build-atlantis_evb_mcu .",
+    "elf": "build-atlantis_evb_mcu/wallabmc/zephyr/zephyr.elf",
+    "ld": "build-atlantis_evb_mcu/wallabmc/zephyr/linker.cmd",
+    "map_file": "build-atlantis_evb_mcu/wallabmc/zephyr/zephyr.map",
+    "linker_vars": "",
+    "skip_sections": ""
+  },
+  {
+    "target_name": "atlantis_slt_mcu_test",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y --no-install-recommends ninja-build device-tree-compiler gperf && pip install west && west init -l . && west update --narrow -o=--depth=1 && pip install -r ../zephyr/scripts/requirements-base.txt -r ../bootloader/mcuboot/zephyr/requirements.txt -r ../modules/hal/espressif/zephyr/requirements.txt && west sdk install -b $HOME -t arm-zephyr-eabi --personal-access-token \"$GITHUB_TOKEN\"",
+    "build_cmd": "west update --narrow -o=--depth=1 && west build --sysbuild -p always -b atlantis_slt_mcu/stm32f746xx/test -d build-atlantis_slt_mcu_test .",
+    "elf": "build-atlantis_slt_mcu_test/wallabmc/zephyr/zephyr.elf",
+    "ld": "build-atlantis_slt_mcu_test/wallabmc/zephyr/linker.cmd",
+    "map_file": "build-atlantis_slt_mcu_test/wallabmc/zephyr/zephyr.map",
+    "linker_vars": "",
+    "skip_sections": ""
+  },
+  {
+    "target_name": "atlantis_evb_mcu_test",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y --no-install-recommends ninja-build device-tree-compiler gperf && pip install west && west init -l . && west update --narrow -o=--depth=1 && pip install -r ../zephyr/scripts/requirements-base.txt -r ../bootloader/mcuboot/zephyr/requirements.txt -r ../modules/hal/espressif/zephyr/requirements.txt && west sdk install -b $HOME -t arm-zephyr-eabi --personal-access-token \"$GITHUB_TOKEN\"",
+    "build_cmd": "west update --narrow -o=--depth=1 && west build --sysbuild -p always -b atlantis_evb_mcu/stm32f746xx/test -d build-atlantis_evb_mcu_test .",
+    "elf": "build-atlantis_evb_mcu_test/wallabmc/zephyr/zephyr.elf",
+    "ld": "build-atlantis_evb_mcu_test/wallabmc/zephyr/linker.cmd",
+    "map_file": "build-atlantis_evb_mcu_test/wallabmc/zephyr/zephyr.map",
+    "linker_vars": "",
+    "skip_sections": ""
+  },
+  {
+    "target_name": "nucleo_f767zi_atlantis_test",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y --no-install-recommends ninja-build device-tree-compiler gperf && pip install west && west init -l . && west update --narrow -o=--depth=1 && pip install -r ../zephyr/scripts/requirements-base.txt -r ../bootloader/mcuboot/zephyr/requirements.txt -r ../modules/hal/espressif/zephyr/requirements.txt && west sdk install -b $HOME -t arm-zephyr-eabi --personal-access-token \"$GITHUB_TOKEN\"",
+    "build_cmd": "west update --narrow -o=--depth=1 && west build --sysbuild -p always -b nucleo_f767zi/stm32f767xx/atlantis/test -d build-nucleo_f767zi_atlantis_test .",
+    "elf": "build-nucleo_f767zi_atlantis_test/wallabmc/zephyr/zephyr.elf",
+    "ld": "build-nucleo_f767zi_atlantis_test/wallabmc/zephyr/linker.cmd",
+    "map_file": "build-nucleo_f767zi_atlantis_test/wallabmc/zephyr/zephyr.map",
+    "linker_vars": "",
+    "skip_sections": ""
+  },
+  {
+    "target_name": "qemu_cortex_m3",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y --no-install-recommends ninja-build device-tree-compiler gperf && pip install west && west init -l . && west update --narrow -o=--depth=1 && pip install -r ../zephyr/scripts/requirements-base.txt -r ../bootloader/mcuboot/zephyr/requirements.txt -r ../modules/hal/espressif/zephyr/requirements.txt && west sdk install -b $HOME -t arm-zephyr-eabi --personal-access-token \"$GITHUB_TOKEN\"",
+    "build_cmd": "west update --narrow -o=--depth=1 && west build -p always -b qemu_cortex_m3 -d build-qemu_cortex_m3 .",
+    "elf": "build-qemu_cortex_m3/zephyr/zephyr.elf",
+    "ld": "build-qemu_cortex_m3/zephyr/linker.cmd",
+    "map_file": "build-qemu_cortex_m3/zephyr/zephyr.map",
+    "linker_vars": "",
+    "skip_sections": ""
+  },
+  {
+    "target_name": "xiao_esp32c6",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y --no-install-recommends ninja-build device-tree-compiler gperf && pip install west && west init -l . && west update --narrow -o=--depth=1 && pip install -r ../zephyr/scripts/requirements-base.txt -r ../bootloader/mcuboot/zephyr/requirements.txt -r ../modules/hal/espressif/zephyr/requirements.txt && west sdk install -b $HOME -t riscv64-zephyr-elf --personal-access-token \"$GITHUB_TOKEN\" && west blobs fetch hal_espressif",
+    "build_cmd": "west update --narrow -o=--depth=1 && west build -p always -b xiao_esp32c6/esp32c6/hpcore -d build-xiao_esp32c6 .",
+    "elf": "build-xiao_esp32c6/zephyr/zephyr.elf",
+    "ld": "build-xiao_esp32c6/zephyr/linker.cmd",
+    "map_file": "build-xiao_esp32c6/zephyr/zephyr.map",
+    "linker_vars": "",
+    "skip_sections": ""
+  }
+]

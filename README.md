@@ -2,6 +2,8 @@
 
 # WallaBMC
 
+[![MemBrowse](https://membrowse.com/badge.svg)](https://membrowse.com/public/tenstorrent-riscv-software/wallabmc)
+
 ## Overview
 
 WallaBMC is a simple, lightweight Baseboard Management Controller (BMC) firmware suitable for STM32 and similar class microcontrollers. Built on the Zephyr RTOS, WallaBMC provides essential BMC functionality including network management, host power control, and web-based administration through a Redfish-compliant interface.
