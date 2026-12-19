@@ -102,7 +102,7 @@
   {
     "target_name": "xiao_esp32c6",
     "setup_cmd": "sudo apt-get update && sudo apt-get install -y --no-install-recommends ninja-build device-tree-compiler gperf && pip install west && west init -l . && west update --narrow -o=--depth=1 && pip install -r ../zephyr/scripts/requirements-base.txt -r ../bootloader/mcuboot/zephyr/requirements.txt -r ../modules/hal/espressif/zephyr/requirements.txt && west sdk install -b $HOME -t riscv64-zephyr-elf --personal-access-token \"$GITHUB_TOKEN\" && west blobs fetch hal_espressif",
-    "build_cmd": "west update --narrow -o=--depth=1 && west build -p always -b xiao_esp32c6/esp32c6/hpcore -d build-xiao_esp32c6 .",
+    "build_cmd": "west update --narrow -o=--depth=1 && west blobs fetch hal_espressif && west build -p always -b xiao_esp32c6/esp32c6/hpcore -d build-xiao_esp32c6 .",
     "elf": "build-xiao_esp32c6/zephyr/zephyr.elf",
     "ld": "build-xiao_esp32c6/zephyr/linker.cmd",
     "map_file": "build-xiao_esp32c6/zephyr/zephyr.map",
